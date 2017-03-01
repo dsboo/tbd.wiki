@@ -30,7 +30,7 @@ numix-circle-icon-theme-git
 
 numix-icon-theme-git
 
-numix-plank
+plank-theme-numix
 
 2. 매일 프로젝트 코딩(업무 외)
 3. 영문자판 연습
