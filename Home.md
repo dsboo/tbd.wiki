@@ -7,3 +7,18 @@
 1. 영어공부
 2. 매일 프로젝트 코딩(업무 외)
 3. 영문자판 연습
+
+#manjaro linux 
+1. partition
+gpt esp boot fat32 128m
+/ root ext4 max
+/var ext4 256
+HiDPI - 165
+sudo pacman -S plank
+yaourt numix
+numix-circle-icon-theme-git
+numix-icon-theme-git
+numix-plank
+
+2. 매일 프로젝트 코딩(업무 외)
+3. 영문자판 연습
