@@ -51,5 +51,11 @@ export XMODIFIERS=@im=fcitx
 
 ````
 
+plank 설치 후 모니터에 이상한 라인이 생기는 경우
+
+https://bbs.archlinux.org/viewtopic.php?id=194770
+
+[settings] - [Window Manager tweak] - [Compositor] - [Show shadow under doxk window] release checkbox
+
 2. 매일 프로젝트 코딩(업무 외)
 3. 영문자판 연습
