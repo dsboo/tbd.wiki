@@ -32,5 +32,7 @@ numix-icon-theme-git
 
 plank-theme-numix
 
+https://kozikow.com/2016/06/03/installing-and-configuring-arch-linux-on-thinkpad-x1-carbon/#Hardware-specification-of-the-laptop
+
 2. 매일 프로젝트 코딩(업무 외)
 3. 영문자판 연습
