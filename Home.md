@@ -38,7 +38,7 @@ sudo pacman -Sy fcitx-hangul fcitx-configtool fcitx libhangul fcitx-gtk2 fcitx-g
 
 sudo pacman -Sy vim
 
-<code>
+````
 
 vim ~/.xprofile
 
@@ -48,7 +48,8 @@ vim ~/.xprofile
 export GTK_IM_MODULE=fcitx
 export QT_IM_MODULE=fcitx
 export XMODIFIERS=@im=fcitx
-</code>
+
+````
 
 2. 매일 프로젝트 코딩(업무 외)
 3. 영문자판 연습
