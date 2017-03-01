@@ -22,6 +22,8 @@ HiDPI - 165
 
 sudo pacman -S plank
 
+yaourt xfce4-windowck-plugin
+
 yaourt numix
 
 numix-circle-icon-theme-git
