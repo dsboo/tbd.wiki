@@ -61,15 +61,34 @@ https://bbs.archlinux.org/viewtopic.php?id=194770
 thinkpad 13 burn bios
 
 yaourt -Sy geteltorito
+
 geteltorito.pl -o bios.img ./r0cur09w.iso
+
 sudo dd if=./bios.img of=/dev/sdb
 
 thinkpad 13 power / fan controller 
 
 yaourt -Sy thinkfan
+
 sudo pacman -Sy tlp
+
 sudo tlp stat
 
+sudo pacman -Sy noto-fonts
+sudo pacman -Sy noto-fonts-cjk
+
+파이어폭스 테마 적용 안될 시 기본 테마 제거
+rm -rf ~/.mozilla/firefox/manjaro.default/chrome
+
+터치패드 제스쳐
+yaourt libinput-gestures
+sudo gpasswd -a $USER input
+vim /etc/libinput-gestures.conf 
+libinput-gestures-setup autostart
+sudo vi /etc/libinput-gestures.conf
+
+리눅스용 expose
+yaourt xfdashboard
 
 http://kwonnam.pe.kr/wiki/linux/xfce
 
