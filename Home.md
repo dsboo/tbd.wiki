@@ -92,5 +92,24 @@ yaourt xfdashboard
 
 http://kwonnam.pe.kr/wiki/linux/xfce
 
+wget -O- http://oph.mdrjr.net/meveric/meveric.asc | apt-key add -
+
+apt-get update && apt-get upgrade
+apt install kodi-addons-odroid
+apt-get install fonts-noto
+apt-get install fonts-noto-cjk
+
+vi /root/.Xresources
+Xft.dpi: 165
+Xft.autohint: 0
+Xft.lcdfilter: lcddefault
+Xft.hintstyle: hintfull
+Xft.hinting: 1
+Xft.antialias: 1
+Xft.rgba: rgb
+
+apt-get install bluez
+bluetoothctl
+
 2. 매일 프로젝트 코딩(업무 외)
 3. 영문자판 연습
