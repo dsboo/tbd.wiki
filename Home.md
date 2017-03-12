@@ -111,5 +111,7 @@ Xft.rgba: rgb
 apt-get install bluez
 bluetoothctl
 
+sudo apt-get install build-essential linux-headers-`uname -r` dkms
+
 2. 매일 프로젝트 코딩(업무 외)
 3. 영문자판 연습
