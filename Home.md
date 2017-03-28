@@ -116,6 +116,7 @@ bluetoothctl
 [bluetooth]# default-agent
 [bluetooth]# scan on
 [bluetooth]# pair 2A:0C:00:0B:0E:F1
+[bluetooth]# trust 2A:0C:00:0B:0E:F1
 [bluetooth]# input PIN
 [bluetooth]# connect 2A:0C:00:0B:0E:F1
 
