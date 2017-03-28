@@ -92,6 +92,7 @@ yaourt xfdashboard
 
 http://kwonnam.pe.kr/wiki/linux/xfce
 
+````
 wget -O- http://oph.mdrjr.net/meveric/meveric.asc | apt-key add -
 
 apt-get update && apt-get upgrade
@@ -109,9 +110,17 @@ Xft.antialias: 1
 Xft.rgba: rgb
 
 apt-get install bluez
+
 bluetoothctl
+[bluetooth]# agent on
+[bluetooth]# default-agent
+[bluetooth]# scan on
+[bluetooth]# pair 2A:0C:00:0B:0E:F1
+[bluetooth]# input PIN
+[bluetooth]# connect 2A:0C:00:0B:0E:F1
 
 sudo apt-get install build-essential linux-headers-`uname -r` dkms
+````
 
 2. 매일 프로젝트 코딩(업무 외)
 3. 영문자판 연습
